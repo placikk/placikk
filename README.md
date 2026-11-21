@@ -25,7 +25,7 @@ I study Math & CS at the University of Wrocław and work as an AI engineer. I li
 
 - **1st place** (unofficial Huawei team), ICPC Europe Championship 2026
 - **Bronze medal**, AMPPZ (Polish Collegiate Programming Contest) 2025
-- **Codeforces Master** (top 2%): [codeforces.com/profile/placik](https://codeforces.com/profile/placik) · [AtCoder](https://atcoder.jp/users/placik)
+- **Codeforces Master** (top 2%): [Codeforces](https://codeforces.com/profile/placik) · [AtCoder](https://atcoder.jp/users/placik)
 - Polish Olympiad in Informatics: bronze ×2 · Mathematical Olympiad: finalist ×2 · AI Olympiad: finalist (top 30)
 
 ## Stack
