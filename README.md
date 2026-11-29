@@ -11,7 +11,7 @@ I study Math & CS at the University of Wrocław and work as an AI engineer. I li
 ## Projects
 
 - **[GeoGolf](https://github.com/placikk/GeoGolf)** · [▶ play in your browser](https://placikk.github.io/GeoGolf/)<br>
-  A geometry puzzle game. You shape conic-section mirrors so that 8 balls fired at once all reach the hole. It runs on a dependency-free engine with exact ray–conic intersection, works offline as a PWA under 100 KB, and has ~700 tests. *TypeScript, Canvas*
+  A geometry puzzle game. You shape conic-section mirrors so that 8 balls fired at once all reach the hole. It runs on a dependency-free engine with exact ray–conic intersection, works offline as a PWA under 100 KB, and has 800+ tests. *TypeScript, Canvas*
 - **[Ratlas](https://github.com/placikk/ratlas)** · [▶ live app](https://ratlas.szczury.workers.dev/)<br>
   A citizen-science app for mapping rats in Wrocław. A multimodal model (Gemini) verifies each photo. Anti-cheat uses perceptual hashing, a PostGIS city geofence and Row Level Security, and faces never go public. *React, Supabase, PostGIS*
 - **[Polish AI Olympiad 2024](https://github.com/placikk/Polish-AI-Olympiad-2024)**<br>
@@ -24,7 +24,7 @@ I study Math & CS at the University of Wrocław and work as an AI engineer. I li
 ## Competitive programming
 
 - **1st place** (unofficial Huawei team), ICPC Europe Championship 2026
-- **Bronze medal**, AMPPZ (Polish Collegiate Programming Contest) 2025
+- **Bronze medals**, AMPPZ (Polish Collegiate Programming Contest) 2025 and 2026
 - **Codeforces Master** (top 2%): [Codeforces](https://codeforces.com/profile/placik) · [AtCoder](https://atcoder.jp/users/placik)
 - Polish Olympiad in Informatics: bronze ×2 · Mathematical Olympiad: finalist ×2 · AI Olympiad: finalist (top 30)
 
