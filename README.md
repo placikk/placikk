@@ -1,37 +1,40 @@
 # Hi, I'm Michał
 
-I study Math & CS at the University of Wrocław and work as an AI engineer. I like problems where algorithms meet messy real-world data, and I like taking them all the way, from the math to something people can actually use.
+I like hard problems and people who build things.
 
-## Now
+Taught myself to code in high school: about a year and a half from almost zero to the final of the Polish Olympiad in Informatics. Then a lot of competitive programming. Lately, shipping products with AI agents.
 
-- **AI Engineer at Line Control.** Adaptive control for industrial production lines (Kalman filtering, quantile tracking, conformal prediction) evaluated in simulation on historical data, and a text-to-SQL agent on local LLMs.
-- **Bachelor's thesis (in progress):** combining conformal prediction with reinforcement learning.
-- **Before that: Algorithm Engineer at Huawei.** Lower bounds for matrix-vector multiplication (with an RL-driven search), and neural inertial navigation for GPS-free tracking on wearables.
+**Now:** AI Engineer at Line Control (AI and optimization for meat-processing and packing lines) and Math & CS at the University of Wrocław. Thesis in progress: conformal prediction meets reinforcement learning.<br>
+**Before:** algorithms and ML research at Huawei.<br>
+**Next:** a company. Looking for a problem worth years of work and people to build it with.
 
-## Projects
+## Things I built
 
-- **[GeoGolf](https://github.com/placikk/GeoGolf)** · [▶ play in your browser](https://placikk.github.io/GeoGolf/)<br>
-  A geometry puzzle game. You shape conic-section mirrors so that 8 balls fired at once all reach the hole. It runs on a dependency-free engine with exact ray–conic intersection, works offline as a PWA under 100 KB, and has 800+ tests. *TypeScript, Canvas*
-- **[Ratlas](https://github.com/placikk/ratlas)** · [▶ live app](https://ratlas.szczury.workers.dev/)<br>
-  A citizen-science app for mapping rats in Wrocław. A multimodal model (Gemini) verifies each photo. Anti-cheat uses perceptual hashing, a PostGIS city geofence and Row Level Security, and faces never go public. *React, Supabase, PostGIS*
-- **[Polish AI Olympiad 2024](https://github.com/placikk/Polish-AI-Olympiad-2024)**<br>
-  Selected solutions from the olympiad, where I was a finalist: neural-network pruning, PGD adversarial attacks, clustering heuristics. *PyTorch*
-- **[TreeMetrics](https://github.com/placikk/treemetrics)**<br>
-  Approximates 2D point sets with tree metrics (hierarchical clustering) and draws custom geometric visualizations. *NumPy, Shapely*
-- **[Competitive-Programming](https://github.com/placikk/Competitive-Programming)**<br>
-  My contest solutions from Codeforces, AtCoder, Meta Hacker Cup and more. *C++*
+- **[GeoGolf](https://github.com/placikk/GeoGolf)** · [▶ play](https://placikk.github.io/GeoGolf/)<br>
+  Bend mirrors so that 8 balls fired at once all land in the hole. Conic sections and exact ray–conic intersection, no physics engine. 27 levels, under 100 KB, 800+ tests. *TypeScript, Canvas*
+- **[Ratlas](https://github.com/placikk/ratlas)** · [▶ live](https://ratlas.szczury.workers.dev/)<br>
+  Mapping rats in Wrocław, one photo at a time. Gemini checks every photo, and perceptual hashing plus a PostGIS city geofence stop the cheaters. Faces never go public. *React, Supabase, PostGIS*
 
-## Competitive programming
+I designed both and made the calls. AI agents (Claude Code) wrote most of the code: spec → plan → tests → review.
 
-- **1st place** (unofficial Huawei team), ICPC Europe Championship 2026
-- **Bronze medals**, AMPPZ (Polish Collegiate Programming Contest) 2025 and 2026
-- **Codeforces Master** (top 2%): [Codeforces](https://codeforces.com/profile/placik) · [AtCoder](https://atcoder.jp/users/placik)
-- Polish Olympiad in Informatics: bronze ×2 · Mathematical Olympiad: finalist ×2 · AI Olympiad: finalist (top 30)
+Older:
+- **[Polish AI Olympiad 2024](https://github.com/placikk/Polish-AI-Olympiad-2024)**: my solutions from the finals (network pruning, PGD attacks, clustering). *PyTorch*
+- **[TreeMetrics](https://github.com/placikk/treemetrics)**: approximating 2D point sets with tree metrics, plus custom geometric plots. *NumPy, Shapely*
+- **[Competitive-Programming](https://github.com/placikk/Competitive-Programming)**: contest solutions from Codeforces, AtCoder, Meta Hacker Cup and more. *C++*
+
+## Contests
+
+Computers are better at these now. I still do them for fun, and for the team.
+
+- **1st place**, ICPC Europe Championship 2026 (unofficial Huawei team)
+- **Bronze**, AMPPZ (Polish Collegiate Programming Contest) 2025 and 2026
+- **Codeforces Master** (top 2%) · [Codeforces](https://codeforces.com/profile/placik) · [AtCoder](https://atcoder.jp/users/placik)
+- Polish Olympiad in Informatics: bronze ×2 · Polish AI Olympiad: finalist (top 30)
 
 ## Stack
 
-Python (PyTorch, NumPy, SciPy, Polars, scikit-learn, LightGBM) · C++ · TypeScript (React) · SQL (PostgreSQL / PostGIS) · LLMs (LangGraph, Ollama, Gemini API) · Docker · agentic development with Claude Code
+Python (PyTorch, NumPy, SciPy, Polars, scikit-learn) · C++ · TypeScript (React) · PostgreSQL / PostGIS · Gemini API · Docker · Claude Code
 
-## Contact
+## Say hi
 
-[michalpla05@gmail.com](mailto:michalpla05@gmail.com) · [LinkedIn](https://linkedin.com/in/michal-plata/)
+Building something hard, or about to? Ping me: [michalpla05@gmail.com](mailto:michalpla05@gmail.com) · [LinkedIn](https://linkedin.com/in/michal-plata/)
